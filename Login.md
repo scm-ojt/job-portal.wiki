@@ -1,6 +1,6 @@
 # Login Page
 
-![Login Image](./images/brainstorming.png)
+![Login Image](./images/login.png)
 
 ## Route Name
 
@@ -10,9 +10,8 @@
 
 1. [Email Address Field](#email-address-field)
 2. [Password Field](#password-field)
-3. [Keep Login Info Checkbox](#keep-login-info-checkbox)
-4. [Forget Password Link](#forget-password-link)
-5. [Login Button](#login-button)
+3. [Login Button](#login-button)
+4. [Register Link](#register-link)
 
 ## Email Address Field
 
@@ -22,14 +21,10 @@ The text field to fill registered email address.
 
 The text field to fill a registered password.
 
-## Keep Login Info Checkbox
-
-The checkbox that to auto-logout after `24hrs` if checked.
-
-## Forget Password Link
-
-It is used to reset the forgotten password. By pressing the link, go to the [Forget Password Page](https://github.com/datorainc/lpcustomize_manage/wiki/Forget-Password-Page).
-
 ## Login Button
 
-The button to [Admin Login Page](https://github.com/datorainc/lpcustomize_manage/wiki/Admin(Datora)-Login-Page).
+The button to [Admin Login Page](https://github.com/scm-ojt/job-portal/wiki/Login).
+
+## Register Link
+
+The link to [Register Page]().
