@@ -2,7 +2,7 @@
 
 - Admin
   - [Login](https://github.com/scm-ojt/job-portal/wiki/Login)
-  - [Dashboard](#)
+  - [Dashboard](https://github.com/scm-ojt/job-portal/wiki/Admin-Dashboard)
   - [Profile](#)
   - User
     - [List](#)
