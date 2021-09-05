@@ -1,7 +1,7 @@
 **Manuals**
 
 - Admin
-  - [Login](#)
+  - [Login](#https://github.com/scm-ojt/job-portal/wiki/Login)
   - [Dashboard](#)
   - [Profile](#)
   - User
