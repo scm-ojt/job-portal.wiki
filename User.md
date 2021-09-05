@@ -10,17 +10,17 @@
 
 1. [Edit User Button](#edit-user-button)
 2. [Delete User Button](#delete-user-button)
-2. [All User Table](#all-user-table)
+3. [All User Table](#all-user-table)
 
 ## Edit User Button
 
-The button to edit user page.
+The button to edit user.
 
 ## Delete User Button
 
 The button to delete user.
 
-## All User Button
+## All User Table
 
 The list for all users.
 

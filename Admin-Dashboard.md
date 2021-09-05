@@ -15,9 +15,9 @@
 5. [Job List](#job-list)
 6. [Contact List](#contact-list)
 7. [Role List](#role-list)
-8. [Company List Chart](#company-chart)
+8. [Company List Chart](#company-list-chart)
 9. [Total Companies per one month](#total-compaies-per-one-month)
-10. [Logout button](#login-button)
+10. [Logout button](#logout-button)
 
 ## Admin Profile link
 
