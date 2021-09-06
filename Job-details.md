@@ -5,7 +5,7 @@
 ## Route Name
 
 ```
-/jobs-detail
+/company-jobs/{id}
 ```
 
 1. [All Job Details](#all-job-details)

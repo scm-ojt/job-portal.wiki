@@ -5,7 +5,7 @@
 ## Route Name
 
 ```
-/job/{id}
+/company-jobs
 ```
 
 1. [All Jobs Table](#all-jobs-table)

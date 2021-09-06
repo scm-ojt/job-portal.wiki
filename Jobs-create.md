@@ -5,7 +5,7 @@
 ## Route Name
 
 ```
-/job/{id}
+/company-jobs/create
 ```
 
 1. [Job Title Field](#job-title-field)

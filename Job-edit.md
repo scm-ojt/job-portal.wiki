@@ -5,7 +5,7 @@
 ## Route Name
 
 ```
-/job/{id}
+/company-jobs/{id}/edit
 ```
 
 1. [Job Title Field](#job-title-field)
