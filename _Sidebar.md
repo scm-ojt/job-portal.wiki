@@ -1,4 +1,4 @@
-**Manuals**
+*Manuals*
 
 - Admin
   - [Login](https://github.com/scm-ojt/job-portal/wiki/Login)
@@ -23,16 +23,13 @@
 
 
 - Company
-  - [Login](#)
-  - [Dashboard](#)
-  - [Profile](#)
-  - [User]
-    - [List](#)
-    - [Edit](#)
+    - [Register](https://github.com/scm-ojt/job-portal/wiki/Company-Register)
+    - [Company Dashboard](https://github.com/scm-ojt/job-portal/wiki/Company-dashboard)
+    - [Company Profile edit](https://github.com/scm-ojt/job-portal/wiki/Company-Profile-Edit)
+  - Job
+    - [Job Create](https://github.com/scm-ojt/job-portal/wiki/Jobs-create)
+    - [All Jobs](https://github.com/scm-ojt/job-portal/wiki/All-jobs)
+    - [Job Edit](https://github.com/scm-ojt/job-portal/wiki/Job-edit)
+    - [Job Details](https://github.com/scm-ojt/job-portal/wiki/Job-details)
 
 - Front Site
- - [Top Page](https://github.com/scm-ojt/job-portal/wiki/Top-Page)
- - [Jobs](#)
- - [Companies](#)
- - [Contact](#)
- - [About](#)
