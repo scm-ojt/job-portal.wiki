@@ -31,4 +31,8 @@
     - [Edit](#)
 
 - Front Site
-
+ - [Top Page](https://github.com/scm-ojt/job-portal/wiki/Top-Page)
+ - [Jobs](#)
+ - [Companies](#)
+ - [Contact](#)
+ - [About](#)
