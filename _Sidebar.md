@@ -23,7 +23,7 @@
 
 
 - Company
-    - [Company Register](https://github.com/scm-ojt/job-portal/wiki/Frontend-Company-Register)
+    - [Company Register](https://github.com/scm-ojt/job-portal/wiki/Company-Register)
     - [Company Dashboard](https://github.com/scm-ojt/job-portal/wiki/Company-dashboard)
     - [Company Profile edit](https://github.com/scm-ojt/job-portal/wiki/Company-Profile-Edit)
   - Job
