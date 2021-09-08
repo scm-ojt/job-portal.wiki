@@ -1,6 +1,6 @@
 # Top Page
 
-![Top Page Image01](./images/Top-Page-01.png)
+![Top Page Image01](../images/Top-Page-01.png)
 
 
 ## Route Name
@@ -20,8 +20,8 @@
 9. [Company Name](#company-name)
 10. [Categories](#categories)
 11. [Category](#category)
-12. [Login](#login)
-13. [Register](#register)
+12. [Login Button](#login-button)
+13. [Register Button](#register-button)
 
 ## Logo
 
@@ -67,16 +67,16 @@ The list for all categories.
 
 Category is to go to category details page.
 
-## Login
+## Login Button
 
 The button is to go to Login page.
 
-## Register
+## Register Button
 
 The button is to go to register page.
 
 
-![Top Page Image02](./images/Top-Page-02.png)
+![Top Page Image02](../images/Top-Page-02.png)
 
 1. [Companies](#companies)
 2. [Company](#company)
@@ -91,9 +91,7 @@ This link is to go to Company details page.
 
 
 
-
-
-![Footer Image](./images/footer.png)
+![Footer Image](../images/footer.png)
 
 1. [Logo](#logo)
 2. [Jobs](#jobs)
