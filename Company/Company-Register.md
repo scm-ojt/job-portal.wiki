@@ -1,6 +1,6 @@
 # Register Page
 
-![Register Image](../images/register.jpeg)
+![Register Image](/images/register.jpeg)
 
 ## Route Name
 
