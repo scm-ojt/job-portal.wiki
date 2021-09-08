@@ -1,6 +1,6 @@
 # About Us
 
-![About Us Image](../images/about-us.png)
+![About Us Image](../images/front-about-us.png)
 
 
 ## Route Name
