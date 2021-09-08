@@ -1,6 +1,6 @@
 # Company Dashboard Page
 
-![Dashboard Image](./images/company-dashboard.png)
+![Dashboard Image](../images/company-dashboard.png)
 
 ## Route Name
 

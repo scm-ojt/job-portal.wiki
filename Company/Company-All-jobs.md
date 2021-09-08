@@ -1,6 +1,6 @@
-# All Jobs Page
+# Company All Jobs Page
 
-![Dashboard Image](./images/all-jobs.png)
+![Dashboard Image](../images/company-all-jobs.png)
 
 ## Route Name
 

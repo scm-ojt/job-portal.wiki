@@ -1,6 +1,6 @@
 # Company Profile Edit Page
 
-![Edit Company Image](./images/company-edit.jpeg)
+![Edit Company Image](../images/company-profile-edit.jpeg)
 
 ## Route Name
 

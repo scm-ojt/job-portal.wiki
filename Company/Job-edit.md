@@ -1,6 +1,6 @@
 # Job Edit Page
 
-![Job Edit Image](./images/job-edit.jpeg)
+![Job Edit Image](../images/job-edit.jpeg)
 
 ## Route Name
 
