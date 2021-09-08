@@ -23,7 +23,7 @@
 
 
 - Company
-    - [Company Register](https://github.com/scm-ojt/job-portal/wiki/Company-Register)
+    - [Company Register](https://github.com/scm-ojt/job-portal/wiki/Frontend-Company-Register)
     - [Company Dashboard](https://github.com/scm-ojt/job-portal/wiki/Company-dashboard)
     - [Company Profile edit](https://github.com/scm-ojt/job-portal/wiki/Company-Profile-Edit)
   - Job
@@ -33,12 +33,12 @@
     - [Job Details](https://github.com/scm-ojt/job-portal/wiki/Job-details)
 
 - Front Site
-  - [Top Page](https://github.com/scm-ojt/job-portal/wiki/Top-Page)
-  - [Jobs](https://github.com/scm-ojt/job-portal/wiki/Frontend/Jobs)
-  - [Job Detail](https://github.com/scm-ojt/job-portal/wiki/Job-Detail)
-  - [Companies](https://github.com/scm-ojt/job-portal/wiki/Companies)
-  - [Company Detail](https://github.com/scm-ojt/job-portal/wiki/Company-Detail)
-  - [Category Detail](https://github.com/scm-ojt/job-portal/wiki/Category-Detail)
-  - [Contact Us](https://github.com/scm-ojt/job-portal/wiki/Contact-us)
-  - [About Us](https://github.com/scm-ojt/job-portal/wiki/About-us)
+  - [Top Page](https://github.com/scm-ojt/job-portal/wiki/Frontend-Top-Page)
+  - [Jobs](https://github.com/scm-ojt/job-portal/wiki/Frontend-Jobs)
+  - [Job Detail](https://github.com/scm-ojt/job-portal/wiki/Frontend-Job-Detail)
+  - [Companies](https://github.com/scm-ojt/job-portal/wiki/Frontend-Companies)
+  - [Company Detail](https://github.com/scm-ojt/job-portal/wiki/Frontend-Company-Detail)
+  - [Category Detail](https://github.com/scm-ojt/job-portal/wiki/Frontend-Category-Detail)
+  - [Contact Us](https://github.com/scm-ojt/job-portal/wiki/Frontend-Contact-us)
+  - [About Us](https://github.com/scm-ojt/job-portal/wiki/Frontend-About-us)
 
