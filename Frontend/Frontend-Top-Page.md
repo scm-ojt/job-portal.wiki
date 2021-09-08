@@ -1,6 +1,6 @@
 # Top Page
 
-![Top Page Image01](../images/Top-Page-01.png)
+![Top Page Image01](../images/front-top-page-01.png)
 
 
 ## Route Name
@@ -76,7 +76,7 @@ The button is to go to Login page.
 The button is to go to register page.
 
 
-![Top Page Image02](../images/Top-Page-02.png)
+![Top Page Image02](../images/front-top-page-02.png)
 
 1. [Companies](#companies)
 2. [Company](#company)
@@ -91,7 +91,7 @@ This link is to go to Company details page.
 
 
 
-![Footer Image](../images/footer.png)
+![Footer Image](../images/front-footer.png)
 
 1. [Logo](#logo)
 2. [Jobs](#jobs)

@@ -1,6 +1,6 @@
 # Category Detail
 
-![Category Detail Image](./images/category-detail.png)
+![Category Detail Image](../images/front-category-detail.png)
 
 
 ## Route Name

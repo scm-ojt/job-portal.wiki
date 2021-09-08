@@ -1,6 +1,6 @@
 # Contact Us
 
-![Contact Us Image](./images/contact-us.png)
+![Contact Us Image](../images/front-contact-us.png)
 
 
 ## Route Name

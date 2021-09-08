@@ -1,6 +1,6 @@
 # Job Detail
 
-![Job Detail Image](../images/Job-Detail.png)
+![Job Detail Image](../images/front-job-detail.png)
 
 
 ## Route Name

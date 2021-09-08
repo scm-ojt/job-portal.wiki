@@ -1,6 +1,6 @@
 # Companies
 
-![All Companies Image](./images/all-companies.png)
+![All Companies Image](../images/front-all-companies.png)
 
 
 ## Route Name

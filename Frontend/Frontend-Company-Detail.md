@@ -1,6 +1,6 @@
 # Company Detail
 
-![Company Detail Image01](./images/company-detail-01.png)
+![Company Detail Image01](../images/front-company-detail-01.png)
 
 
 ## Route Name
@@ -25,7 +25,7 @@ This is Company History.
 
 This is Company Description.
 
-![Company Detail Image02](./images/company-detail-02.png)
+![Company Detail Image02](../images/front-company-detail-02.png)
 
 1. [Company Address](#company-address)
 2. [Company Contact Information](#company-contact-information)
