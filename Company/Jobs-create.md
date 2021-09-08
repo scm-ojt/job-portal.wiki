@@ -1,6 +1,6 @@
 # Job Create Page
 
-![Job Create Image](../images/job-create.jpeg)
+![Job Create Image](/images/job-create.jpeg)
 
 ## Route Name
 
