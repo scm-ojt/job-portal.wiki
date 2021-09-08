@@ -33,12 +33,12 @@
     - [Job Details](https://github.com/scm-ojt/job-portal/wiki/Job-details)
 
 - Front Site
-- [Top Page](https://github.com/scm-ojt/job-portal/wiki/Top-Page)
-- [Jobs](https://github.com/scm-ojt/job-portal/wiki/Frontend/Jobs)
-- [Job Detail](https://github.com/scm-ojt/job-portal/wiki/Job-Detail)
-- [Companies](https://github.com/scm-ojt/job-portal/wiki/Companies)
-- [Company Detail](https://github.com/scm-ojt/job-portal/wiki/Company-Detail)
-- [Category Detail](https://github.com/scm-ojt/job-portal/wiki/Category-Detail)
-- [Contact Us](https://github.com/scm-ojt/job-portal/wiki/Contact-us)
-- [About Us](https://github.com/scm-ojt/job-portal/wiki/About-us)
+  - [Top Page](https://github.com/scm-ojt/job-portal/wiki/Top-Page)
+  - [Jobs](https://github.com/scm-ojt/job-portal/wiki/Frontend/Jobs)
+  - [Job Detail](https://github.com/scm-ojt/job-portal/wiki/Job-Detail)
+  - [Companies](https://github.com/scm-ojt/job-portal/wiki/Companies)
+  - [Company Detail](https://github.com/scm-ojt/job-portal/wiki/Company-Detail)
+  - [Category Detail](https://github.com/scm-ojt/job-portal/wiki/Category-Detail)
+  - [Contact Us](https://github.com/scm-ojt/job-portal/wiki/Contact-us)
+  - [About Us](https://github.com/scm-ojt/job-portal/wiki/About-us)
 
